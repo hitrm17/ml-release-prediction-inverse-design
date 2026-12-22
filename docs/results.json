@@ -1,0 +1,220 @@
+{
+  "source": "Saved outputs from notebooks 05 through 08. Displayed values are rounded.",
+  "evaluation": {
+    "model": "LightGBM + bounded isotonic regression",
+    "development_profiles": 144,
+    "held_out_profiles": 37,
+    "development_rows": 2425,
+    "held_out_rows": 615,
+    "mae_pp": 8.809,
+    "rmse_pp": 13.0005,
+    "r2": 0.7899,
+    "profile_mae_pp": 10.9176
+  },
+  "uncertainty": {
+    "nominal_pct": 90.0,
+    "complete_profiles_pct": 83.7838,
+    "observations_pct": 97.561
+  },
+  "shap": {
+    "contributions": 42560,
+    "n_features": 14,
+    "top_feature": "time_days"
+  },
+  "inverse_design": {
+    "candidates": 139,
+    "evaluated_formulations": 47,
+    "evaluations": 84,
+    "target_points": 420,
+    "scenarios": [
+      {
+        "id": "S01",
+        "drug": "PTX",
+        "days": 30,
+        "eligible": 28,
+        "shortlist": [
+          {
+            "id": "CAND_109",
+            "mae_pp": 5.6114
+          },
+          {
+            "id": "CAND_110",
+            "mae_pp": 5.9441
+          },
+          {
+            "id": "CAND_111",
+            "mae_pp": 6.4883
+          }
+        ],
+        "top_curve": [
+          {
+            "day": 7.0,
+            "target_pct": 20.0,
+            "prediction_pct": 25.5762
+          },
+          {
+            "day": 12.75,
+            "target_pct": 35.0,
+            "prediction_pct": 37.8891
+          },
+          {
+            "day": 18.5,
+            "target_pct": 50.0,
+            "prediction_pct": 49.8393
+          },
+          {
+            "day": 24.25,
+            "target_pct": 65.0,
+            "prediction_pct": 60.1413
+          },
+          {
+            "day": 30.0,
+            "target_pct": 80.0,
+            "prediction_pct": 65.4278
+          }
+        ]
+      },
+      {
+        "id": "S02",
+        "drug": "PTX",
+        "days": 60,
+        "eligible": 23,
+        "shortlist": [
+          {
+            "id": "CAND_099",
+            "mae_pp": 6.7442
+          },
+          {
+            "id": "CAND_108",
+            "mae_pp": 7.189
+          },
+          {
+            "id": "CAND_102",
+            "mae_pp": 7.5285
+          }
+        ],
+        "top_curve": [
+          {
+            "day": 7.0,
+            "target_pct": 20.0,
+            "prediction_pct": 23.9319
+          },
+          {
+            "day": 20.25,
+            "target_pct": 35.0,
+            "prediction_pct": 41.8473
+          },
+          {
+            "day": 33.5,
+            "target_pct": 50.0,
+            "prediction_pct": 51.3359
+          },
+          {
+            "day": 46.75,
+            "target_pct": 65.0,
+            "prediction_pct": 59.4296
+          },
+          {
+            "day": 60.0,
+            "target_pct": 80.0,
+            "prediction_pct": 63.9644
+          }
+        ]
+      },
+      {
+        "id": "S03",
+        "drug": "PTX",
+        "days": 90,
+        "eligible": 14,
+        "shortlist": [
+          {
+            "id": "CAND_101",
+            "mae_pp": 5.1768
+          },
+          {
+            "id": "CAND_102",
+            "mae_pp": 5.2639
+          },
+          {
+            "id": "CAND_100",
+            "mae_pp": 5.4487
+          }
+        ],
+        "top_curve": [
+          {
+            "day": 7.0,
+            "target_pct": 20.0,
+            "prediction_pct": 22.3294
+          },
+          {
+            "day": 27.75,
+            "target_pct": 35.0,
+            "prediction_pct": 44.2974
+          },
+          {
+            "day": 48.5,
+            "target_pct": 50.0,
+            "prediction_pct": 53.1378
+          },
+          {
+            "day": 69.25,
+            "target_pct": 65.0,
+            "prediction_pct": 63.9154
+          },
+          {
+            "day": 90.0,
+            "target_pct": 80.0,
+            "prediction_pct": 69.9653
+          }
+        ]
+      },
+      {
+        "id": "S04",
+        "drug": "LDC",
+        "days": 30,
+        "eligible": 19,
+        "shortlist": [
+          {
+            "id": "CAND_054",
+            "mae_pp": 3.8369
+          },
+          {
+            "id": "CAND_048",
+            "mae_pp": 4.4796
+          },
+          {
+            "id": "CAND_055",
+            "mae_pp": 4.8165
+          }
+        ],
+        "top_curve": [
+          {
+            "day": 7.0,
+            "target_pct": 20.0,
+            "prediction_pct": 10.4542
+          },
+          {
+            "day": 12.75,
+            "target_pct": 35.0,
+            "prediction_pct": 31.2736
+          },
+          {
+            "day": 18.5,
+            "target_pct": 50.0,
+            "prediction_pct": 50.0512
+          },
+          {
+            "day": 24.25,
+            "target_pct": 65.0,
+            "prediction_pct": 68.6082
+          },
+          {
+            "day": 30.0,
+            "target_pct": 80.0,
+            "prediction_pct": 77.7472
+          }
+        ]
+      }
+    ]
+  }
+}

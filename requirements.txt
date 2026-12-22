@@ -1,0 +1,15 @@
+# Research notebook dependencies. The static report and verify.py do not need them.
+jupyterlab
+ipykernel
+ipython
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+joblib
+pillow
+openpyxl
+xgboost
+lightgbm
